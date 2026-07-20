@@ -14,8 +14,8 @@ Shows:
 - first image from `images`
 
 Loading state uses Lottie, switching from loading to content uses
-`AnimatedCrossFade`, API requests use `Dio`, and screen state is handled by
-`flutter_bloc`.
+`AnimatedCrossFade` in `CharactersStateView`, API requests use `Dio`, and
+screen state is handled by `flutter_bloc`.
 
 ## Structure
 
